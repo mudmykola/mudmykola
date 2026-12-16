@@ -27,32 +27,41 @@
 
 ## Technology Stack
 
-![Frontend](https://skillicons.dev/icons?i=vue,nuxtjs,pinia,ts,js,tailwind,html,css,sass,vite&theme=dark&perline=5)
-
-![Infrastructure](https://skillicons.dev/icons?i=git,github,docker,cloudflare,firebase,supabase,graphql,py,figma,webpack&theme=dark&perline=5)
+| Frontend Engineering | Commerce Engineering |
+| :---: | :---: |
+| ![Frontend](https://skillicons.dev/icons?i=vue,nuxtjs,pinia,ts,js&theme=dark) | ![Shopify](https://img.shields.io/badge/Shopify_Plus-18181B?style=for-the-badge&logo=shopify&logoColor=95BF47) ![Liquid](https://img.shields.io/badge/Liquid-18181B?style=for-the-badge&logo=shopify&logoColor=95BF47) |
+| Vue · Nuxt · Pinia · TypeScript · JavaScript | Shopify Plus · Liquid · Headless Commerce |
+| **UI & Styling** | **APIs & Infrastructure** |
+| ![UI](https://skillicons.dev/icons?i=html,css,sass,tailwind,figma&theme=dark) | ![Infrastructure](https://skillicons.dev/icons?i=graphql,cloudflare,firebase,supabase&theme=dark) |
+| HTML · CSS · Sass · Tailwind · Figma | GraphQL · Cloudflare · Firebase · Supabase |
+| **Developer Tools** | **Analytics & AI** |
+| ![Tools](https://skillicons.dev/icons?i=git,github,vite,docker,py&theme=dark) | ![GA4](https://img.shields.io/badge/GA4-18181B?style=for-the-badge&logo=googleanalytics&logoColor=E37400) ![AI](https://img.shields.io/badge/AI_Agents-18181B?style=for-the-badge&logo=anthropic&logoColor=white) |
+| Git · GitHub · Vite · Docker · Python | GA4 · Amplitude · AI-driven SDLC |
 
 ---
 
 ## What I Do
 
-| E-commerce | Engineering | Growth |
+| E-commerce Engineering | Frontend Engineering | Growth & Optimization |
 | :--- | :--- | :--- |
-| Shopify Plus | Vue & Nuxt Architecture | Core Web Vitals |
-| DTC Storefronts | Headless Storefronts | Technical SEO |
-| Subscriptions | API Integrations | CRO |
-| Bundles & Checkout | AI-driven SDLC | GA4 & Amplitude |
+| ![Commerce](https://img.shields.io/badge/COMMERCE-95BF47?style=for-the-badge&logo=shopify&logoColor=white) | ![Frontend](https://img.shields.io/badge/FRONTEND-00DC82?style=for-the-badge&logo=nuxt&logoColor=white) | ![Growth](https://img.shields.io/badge/GROWTH-8B5CF6?style=for-the-badge&logo=googleanalytics&logoColor=white) |
+| Shopify Plus Development | Vue & Nuxt Architecture | Core Web Vitals |
+| DTC & Headless Storefronts | Scalable UI Systems | Technical SEO |
+| Subscriptions & Bundles | API Integrations | Conversion Optimization |
+| Shopify Markets | TypeScript Development | GA4 & Amplitude |
+| Shopify Flow Automation | AI-driven SDLC | Analytics & Tracking |
 
 ---
 
 ## Featured Products
 
-| DevKit;tools | MUD Tech Blog |
-| :---: | :---: |
-| ![DevKit](https://img.shields.io/badge/DEVKIT-TOOLS-00DC82?style=for-the-badge) | ![Blog](https://img.shields.io/badge/MUD-TECH_BLOG-8B5CF6?style=for-the-badge) |
-| Developer productivity platform | Technology and engineering journal |
-| Utilities for development, SEO and e-commerce | Release notes, technical insights and industry updates |
-| ![Tools](https://img.shields.io/badge/Developer_Tools-18181B?style=flat-square) ![SEO](https://img.shields.io/badge/SEO-18181B?style=flat-square) | ![News](https://img.shields.io/badge/Tech_News-18181B?style=flat-square) ![Research](https://img.shields.io/badge/Research-18181B?style=flat-square) |
-| [![Explore](https://img.shields.io/badge/EXPLORE_PRODUCT-00DC82?style=for-the-badge)](https://devkit-tools.pp.ua/) | [![Read](https://img.shields.io/badge/READ_JOURNAL-8B5CF6?style=for-the-badge)](https://mykolamud.pp.ua/blog) |
+| MUD Tech Blog | DevKit;tools | PAGIO |
+| :---: | :---: | :---: |
+| ![MUD Tech Blog](https://img.shields.io/badge/MUD-TECH_BLOG-E76F51?style=for-the-badge&logo=devdotto&logoColor=white) | ![DevKit](https://img.shields.io/badge/DEVKIT-TOOLS-007C4D?style=for-the-badge&logo=codepen&logoColor=white) | ![PAGIO](https://img.shields.io/badge/PAGIO-READING_JOURNAL-90532C?style=for-the-badge&logo=bookstack&logoColor=white) |
+| **Technology & Engineering Journal** | **Developer Productivity Platform** | **Personal Reading Journal** |
+| Technology news, release updates and engineering insights. | Practical tools for web development, SEO and Shopify. | Digital bookshelf, reading tracking and personal library management. |
+| ![Tech News](https://img.shields.io/badge/Tech_News-18181B?style=flat-square) ![Research](https://img.shields.io/badge/Research-18181B?style=flat-square) | ![Developer Tools](https://img.shields.io/badge/Dev_Tools-18181B?style=flat-square) ![SEO](https://img.shields.io/badge/SEO-18181B?style=flat-square) | ![PWA](https://img.shields.io/badge/PWA-18181B?style=flat-square) ![Reading](https://img.shields.io/badge/Reading_Tracker-18181B?style=flat-square) |
+| [![Visit Blog](https://img.shields.io/badge/VISIT_BLOG-AB4626?style=for-the-badge)](https://mud-tech-blog.web.app/) | [![Explore Tools](https://img.shields.io/badge/EXPLORE_TOOLS-007C4D?style=for-the-badge)](https://devkit-tools.pp.ua/) | [![Open Pagio](https://img.shields.io/badge/OPEN_PAGIO-90532C?style=for-the-badge)](https://pagio.pp.ua/) |
 
 ---
 
@@ -67,7 +76,7 @@
 
 ## Development Activity
 
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=mudmykola&bg_color=0d1117&color=00DC82&line=00DC82&point=ffffff&area=true&hide_border=true)
+![GitHub Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudmykola&bg_color=0d1117&color=00DC82&line=00DC82&point=ffffff&area=true&hide_border=true)
 
 ---
 
